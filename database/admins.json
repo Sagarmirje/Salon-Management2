@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "$2a$10$bDe3lHxo//ru8PLa8CJSBOIwn8m4crsEZRpRALVXUCQtT9MZ.lsdW",
+    "name": "Administrator",
+    "email": "admin@salon.com"
+  }
+]

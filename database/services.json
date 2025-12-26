@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Hair Cutting",
+    "price": 45,
+    "duration": "45 min",
+    "icon": "fa-scissors",
+    "description": "Professional haircut with styling"
+  },
+  {
+    "id": 2,
+    "name": "Hair Coloring",
+    "price": 85,
+    "duration": "90 min",
+    "icon": "fa-palette",
+    "description": "Full hair coloring service"
+  },
+  {
+    "id": 3,
+    "name": "Shaving",
+    "price": 25,
+    "duration": "30 min",
+    "icon": "fa-person",
+    "description": "Classic shaving experience"
+  },
+  {
+    "id": 4,
+    "name": "Hair Treatment",
+    "price": 65,
+    "duration": "60 min",
+    "icon": "fa-spa",
+    "description": "Deep conditioning treatment"
+  },
+  {
+    "id": 5,
+    "name": "Styling",
+    "price": 55,
+    "duration": "45 min",
+    "icon": "fa-wand-magic-sparkles",
+    "description": "Special event styling"
+  },
+  {
+    "id": 6,
+    "name": "Beard Trim",
+    "price": 30,
+    "duration": "30 min",
+    "icon": "fa-cut",
+    "description": "Professional beard grooming"
+  }
+]

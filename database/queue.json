@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1763389359686,
+    "customerName": "Sagar",
+    "customerPhone": "9902574774",
+    "appointmentTime": "2025-11-18T19:52",
+    "services": [
+      {
+        "id": 1,
+        "name": "Hair Cutting",
+        "price": 45,
+        "duration": "45 min",
+        "icon": "fa-scissors",
+        "description": "Professional haircut with styling"
+      },
+      {
+        "id": 5,
+        "name": "Styling",
+        "price": 55,
+        "duration": "45 min",
+        "icon": "fa-wand-magic-sparkles",
+        "description": "Special event styling"
+      }
+    ],
+    "totalAmount": 100,
+    "status": "completed",
+    "bookedAt": "2025-11-17T14:22:39.686Z",
+    "queueNumber": 1
+  },
+  {
+    "id": 1763389402129,
+    "customerName": "puneet",
+    "customerPhone": "8147058172",
+    "appointmentTime": "2025-11-18T19:53",
+    "services": [
+      {
+        "id": 3,
+        "name": "Shaving",
+        "price": 25,
+        "duration": "30 min",
+        "icon": "fa-person",
+        "description": "Classic shaving experience"
+      },
+      {
+        "id": 2,
+        "name": "Hair Coloring",
+        "price": 85,
+        "duration": "90 min",
+        "icon": "fa-palette",
+        "description": "Full hair coloring service"
+      }
+    ],
+    "totalAmount": 110,
+    "status": "completed",
+    "bookedAt": "2025-11-17T14:23:22.129Z",
+    "queueNumber": 2
+  },
+  {
+    "id": 1763390343913,
+    "customerName": "Sagar ",
+    "customerPhone": "9902574774",
+    "appointmentTime": "2025-11-18T20:09",
+    "services": [
+      {
+        "id": 1,
+        "name": "Hair Cutting",
+        "price": 45,
+        "duration": "45 min",
+        "icon": "fa-scissors",
+        "description": "Professional haircut with styling"
+      },
+      {
+        "id": 6,
+        "name": "Beard Trim",
+        "price": 30,
+        "duration": "30 min",
+        "icon": "fa-cut",
+        "description": "Professional beard grooming"
+      }
+    ],
+    "totalAmount": 75,
+    "status": "completed",
+    "bookedAt": "2025-11-17T14:39:03.913Z",
+    "queueNumber": 1
+  },
+  {
+    "id": 1763390373031,
+    "customerName": "Puneet",
+    "customerPhone": "9620445662",
+    "appointmentTime": "2025-11-18T20:09",
+    "services": [
+      {
+        "id": 2,
+        "name": "Hair Coloring",
+        "price": 85,
+        "duration": "90 min",
+        "icon": "fa-palette",
+        "description": "Full hair coloring service"
+      },
+      {
+        "id": 1,
+        "name": "Hair Cutting",
+        "price": 45,
+        "duration": "45 min",
+        "icon": "fa-scissors",
+        "description": "Professional haircut with styling"
+      }
+    ],
+    "totalAmount": 130,
+    "status": "completed",
+    "bookedAt": "2025-11-17T14:39:33.031Z",
+    "queueNumber": 2
+  },
+  {
+    "id": 1763390544531,
+    "customerName": "Sagar ",
+    "customerPhone": "9620445662",
+    "appointmentTime": "2025-11-17T20:12",
+    "services": [
+      {
+        "id": 1,
+        "name": "Hair Cutting",
+        "price": 45,
+        "duration": "45 min",
+        "icon": "fa-scissors",
+        "description": "Professional haircut with styling"
+      },
+      {
+        "id": 6,
+        "name": "Beard Trim",
+        "price": 30,
+        "duration": "30 min",
+        "icon": "fa-cut",
+        "description": "Professional beard grooming"
+      }
+    ],
+    "totalAmount": 75,
+    "status": "waiting",
+    "bookedAt": "2025-11-17T14:42:24.531Z",
+    "queueNumber": 2
+  },
+  {
+    "id": 1766731463824,
+    "customerName": "Eranna",
+    "customerPhone": "9902574774",
+    "appointmentTime": "2025-12-27T12:14",
+    "services": [
+      {
+        "id": 1,
+        "name": "Hair Cutting",
+        "price": 45,
+        "duration": "45 min",
+        "icon": "fa-scissors",
+        "description": "Professional haircut with styling"
+      }
+    ],
+    "totalAmount": 45,
+    "status": "waiting",
+    "bookedAt": "2025-12-26T06:44:23.824Z",
+    "queueNumber": 2
+  }
+]
