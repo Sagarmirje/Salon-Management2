@@ -1,5 +1,5 @@
 // API Configuration
-const API_URL = 'http://localhost:3000/api';
+const API_URL = window.location.origin + '/api';
 
 // Admin credentials (in production, this should be handled server-side)
 const ADMIN_CREDENTIALS = {
